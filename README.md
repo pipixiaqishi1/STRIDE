@@ -1,6 +1,6 @@
 <div align="center">
 
-# STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning
+# [NeurIPS 2026] STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning
 
 [![arXiv](https://img.shields.io/badge/arXiv-2605.18851-b31b1b.svg)](https://arxiv.org/abs/2605.18851)
 [![License](https://img.shields.io/badge/License-NTUITIVE_Non--Commercial-green.svg)](LICENSE)
@@ -77,7 +77,7 @@ All gradient updates are strictly tied to final correctness. This design guarant
 | Model | MATH500 | AIME 2024 | AIME 2025 | AMC 2023 | Olympiad Bench | Math Avg. | BGQA | CRUX Eval | Strategy QA | Table Bench | OOD Avg. |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | *Qwen2.5-7B-SFT* | | | | | | | | | | | |
-| &nbsp;&nbsp;+ GRPO | 74.6 | 13.3 | 13.3 | 50.0 | 36.9 | 37.0 | 55.3 | 48.8 | 88.1 | 38.2 | 57.6 |
+| &nbsp;&nbsp;+ GRPO | 74.6 | 13.3 | 10.0 | 50.0 | 36.9 | 37.0 | 55.3 | 48.8 | 88.1 | 38.2 | 57.6 |
 | &nbsp;&nbsp;+ TANGO | 81.4 | 20.0 | 20.0 | 65.0 | 43.9 | 46.1 | 60.5 | 51.4 | 90.0 | 42.3 | 61.1 |
 | &nbsp;&nbsp;+ **STRIDE (Ours)** | **84.6** | **26.7** | **23.3** | **75.0** | **46.1** | **51.1** | **66.8** | **57.0** | **92.0** | **43.8** | **64.9** |
 | *Llama3.1-8B-SFT* | | | | | | | | | | | |
